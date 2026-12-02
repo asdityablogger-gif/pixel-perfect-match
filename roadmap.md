@@ -1,5 +1,5 @@
 # Finish Baby Help Buddy
 
-- [ ] Confirm the app's type and regression checks.
-- [ ] Verify onboarding, saving a baby, reload persistence, and key screens in the preview.
-- [ ] Fix any confirmed issues and verify the final preview.
+- [ ] Prepare a locally bundled Capacitor Android project that opens in Android Studio.
+- [ ] Verify the Android web asset bundle and document the Android Studio / Play Console release steps.
+- [ ] Identify any owner-only requirements that prevent actual Google Play publication.
