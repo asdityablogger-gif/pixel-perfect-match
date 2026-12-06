@@ -6,12 +6,16 @@
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
+    "build:capacitor": "bun run build && node scripts/prepare-capacitor.mjs",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write .",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "android:assets": "capacitor-assets generate android --assetPath assets",
+    "android:sync": "bun run build:capacitor && cap sync android",
+    "android:open": "cap open android"
   },
   "overrides": {
     "rolldown": "1.2.1"

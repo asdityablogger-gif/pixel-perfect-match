@@ -22,3 +22,7 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+## Android
+
+See [ANDROID_STUDIO.md](ANDROID_STUDIO.md) for Android Studio import, app sync, signing, and Google Play release steps.
