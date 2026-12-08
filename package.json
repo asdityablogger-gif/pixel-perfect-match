@@ -13,7 +13,7 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "test:watch": "vitest",
-    "android:assets": "capacitor-assets generate android --assetPath assets",
+    "android:assets": "capacitor-assets generate --android --assetPath assets",
     "android:sync": "bun run build:capacitor && cap sync android",
     "android:open": "cap open android"
   },
